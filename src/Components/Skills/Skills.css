@@ -1,0 +1,54 @@
+/* Swiper Pagination Dots */
+.swiper-pagination-bullet {
+  background-color: #cbd5e1 !important;
+  opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #2dc966 !important;
+  transform: scale(1.3);
+}
+
+/* Swiper Arrows */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #2dc966 !important;
+  font-size: 24px !important;
+  transition: all 0.3s ease;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: #16a34a !important;
+  transform: scale(1.1);
+}
+
+/* Optional border animation (if you want background pulse) */
+.borderBeam {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--size, 100px);
+  height: var(--size, 100px);
+  border: var(--border-width, 2px) solid transparent;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle,
+      var(--color-from, #87ceeb) 0%,
+      var(--color-to, #00bfff) 70%);
+  opacity: 0.2;
+  animation: borderPulse var(--duration, 10s) infinite ease-in-out;
+  z-index: 0;
+}
+
+@keyframes borderPulse {
+  0%,100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.15;
+  }
+
+  50% {
+    transform: translate(-50%, -50%) scale(1.15);
+    opacity: 0.35;
+  }
+}
